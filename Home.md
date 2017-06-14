@@ -1,1 +1,1 @@
-Move to [docs/](https://github.com/muzuiget/download_dialog_tweak/blob/master/docs/)
+Move to [docs](https://github.com/muzuiget/download_dialog_tweak/blob/master/docs/)
